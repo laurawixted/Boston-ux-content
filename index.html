@@ -583,6 +583,12 @@
     }
     .meetup-card-rsvp a:hover { background: var(--blue-lt); }
 
+    .meetup-card-body p.meetup-card-notice {
+      margin-top: 0.75rem;
+      font-weight: 700;
+      color: #FF6B6B;
+    }
+
     /* Stretched link: the RSVP anchor's ::after covers the whole card */
     .meetup-card-clickable { position: relative; transition: box-shadow 0.2s, border-color 0.2s; }
     .meetup-card-clickable:hover { box-shadow: 0 12px 40px rgba(30,60,120,0.45), 0 0 0 1px var(--blue); border-color: var(--blue); }
@@ -1008,14 +1014,12 @@
       <h3 class="events-section-label" id="next-meetup">Next meetup</h3>
       <div class="meetup-cards">
         <div class="meetup-card">
-          <a href="https://www.eventbrite.com/e/boston-ux-content-meetup-1-year-anniversary-celebration-tickets-2005238022906?utm_campaign=social&amp;utm_content=attendeeshare&amp;utm_medium=discovery&amp;utm_term=listing&amp;aff=ebdsshcopyurl" target="_blank" rel="noopener noreferrer" aria-label="View the anniversary party on Eventbrite (opens in new tab)">
-            <img src="images/eventbrite-dec-17-2026.png" alt="Boston UX Content 1-year anniversary party" class="meetup-card-image no-zoom">
-          </a>
+          <img src="images/eventbrite-dec-17-2026.png" alt="Boston UX Content 1-year anniversary party" class="meetup-card-image no-zoom">
           <div class="meetup-card-body">
             <div class="meetup-card-date">Thu, Dec 17, 2026 &middot; 6&ndash;8 PM</div>
             <h4>Our 1-year anniversary party</h4>
             <p>Join us for food, conversation, and a relaxed evening celebrating one year of Boston UX Content&mdash;no speakers or agenda. Come by Thursday, Dec 17, from 6&ndash;8 PM at Peerspace, 705 Cambridge Street, Cambridge, MA.</p>
-            <div class="meetup-card-rsvp"><a href="https://www.eventbrite.com/e/boston-ux-content-meetup-1-year-anniversary-celebration-tickets-2005238022906?utm_campaign=social&amp;utm_content=attendeeshare&amp;utm_medium=discovery&amp;utm_term=listing&amp;aff=ebdsshcopyurl" target="_blank" rel="noopener noreferrer">RSVP<span class="visually-hidden"> (opens in new tab)</span></a></div>
+            <p class="meetup-card-notice">Event canceled&mdash;will be rescheduled in January 2027</p>
           </div>
         </div>
       </div>
